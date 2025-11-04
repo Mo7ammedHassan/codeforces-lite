@@ -1,0 +1,39 @@
+اريد عمل موقع لحل المشاكل البرمجية 
+
+اريد ان يوجد في الموقع مسائل عندها (name و id و description , memory limit examples (input ,output , time limit,  rate , tages)
+
+المسائل يجب ان تكون في منافسه "contest"  هذه المنافسة تتكون من  (name,type, start time,end time,duration ,id ) 
+
+المستخدم يستطيع رفع حل للمسألة في  contest ما  والحل يتكون من ( verdict ,source code , language ,submit time )
+ 
+المستخدم يستطيع انشأ مسألة
+
+المستخدم يستطيع رؤية مسائل في مستوى معين حيث لا يكون ال contest المنضم لها خاصه 
+
+المستخدم لديه (id,handle ,email,password , rank,category,country ,photo,rate,max rate) 
+
+ المستخدم ايضا يستطيع تكوين صداقات مع مستخدمين اخرين والمستخدمين الاخرين لا يعرفون انه تم مصادقتهم
+
+المستخدم أيضا يستطيع الانضمام لمجموعه المجموعة عباره عن ( id, name , photo ,description , هل هو خاص ام يظهر للعامة و الوقت الذي أنشئ فيه ) 
+
+
+المجموعة لها مدير 
+
+ال contest لديه منشئ و كاتبين
+
+ال contest ممكن تكون موجوده في مجموعه و ممكن لا
+
+المستخدم عند rate معين بياخد rank الي هي عباره عن ( id,name,color, min rate ,max rate ) 
+
+المستخدم يستطيع كتابة منشور blog عن contest معين او داخل مجموعة هذا المنشور لديه ( id , voting rate , title , content ,  create time )
+
+المستخدم يستطيع عمل comment على blog ال comment يتكون من                    
+( id ,content ,voting rate ,parent type(problem or blog ) create time)
+
+المستخدم يستطيع رؤية المجموعات العامة والانضمام لها 
+
+المستخدم يستطيع انشاء مجموعة
+ 
+المستخدم المنشئ لمجموعة يستطيع ان يضع مديرين للمجموعة
+
+المستخدم يستطيع وضع filter لإظهار المسائل  
